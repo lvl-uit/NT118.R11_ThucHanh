@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/Layout_Cau01"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fitsSystemWindows="true"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+  <!-- Khoảng trống tránh camera đục lỗ / thanh trạng thái trên Pixel 7 -->
+  <Space
+      android:layout_width="match_parent"
+      android:layout_height="0dp" />
+
+  <!-- Khung tiêu đề đóng ở trên cùng -->
+  <LinearLayout
+      android:layout_width="match_parent"
+      android:layout_height="wrap_content"
+      android:background="#1976D2"
+      android:elevation="4dp"
+      android:gravity="center"
+      android:padding="12dp"
+      android:layout_marginBottom="24dp">
+
+    <TextView
+        android:id="@+id/Tv_TieuDe01"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Phần I - Câu 01: SharedPreferences"
+        android:textColor="#FFFFFF"
+        android:textSize="18sp"
+        android:textStyle="bold" />
+  </LinearLayout>
+
+  <EditText
+      android:id="@+id/Edt_HoTen"
+      android:layout_width="match_parent"
+      android:layout_height="wrap_content"
+      android:background="@android:drawable/editbox_background"
+      android:hint="Họ và tên"
+      android:padding="12dp"
+      android:layout_marginBottom="12dp" />
+
+  <EditText
+      android:id="@+id/Edt_Tuoi"
+      android:layout_width="match_parent"
+      android:layout_height="wrap_content"
+      android:background="@android:drawable/editbox_background"
+      android:hint="Tuổi"
+      android:inputType="number"
+      android:padding="12dp"
+      android:layout_marginBottom="12dp" />
+
+  <EditText
+      android:id="@+id/Edt_QueQuan"
+      android:layout_width="match_parent"
+      android:layout_height="wrap_content"
+      android:background="@android:drawable/editbox_background"
+      android:hint="Quê quán"
+      android:padding="12dp"
+      android:layout_marginBottom="24dp" />
+
+  <LinearLayout
+      android:layout_width="match_parent"
+      android:layout_height="wrap_content"
+      android:orientation="horizontal"
+      android:layout_marginBottom="24dp">
+
+    <Button
+        android:id="@+id/Bt_Luu"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginEnd="10dp"
+        android:layout_weight="1"
+        android:text="Lưu" />
+
+    <Button
+        android:id="@+id/Bt_TaiDuLieu"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:text="Tải Dữ Liệu" />
+  </LinearLayout>
+
+  <TextView
+      android:layout_width="match_parent"
+      android:layout_height="wrap_content"
+      android:text="Kết quả hiển thị:"
+      android:textSize="16sp"
+      android:textStyle="bold"
+      android:layout_marginBottom="8dp" />
+
+  <TextView
+      android:id="@+id/Tv_KetQua"
+      android:layout_width="match_parent"
+      android:layout_height="wrap_content"
+      android:background="#F0F0F0"
+      android:padding="16dp"
+      android:text="Kết quả sẽ hiển thị ở đây"
+      android:textColor="#333333"
+      android:textSize="16sp" />
+
+</LinearLayout>

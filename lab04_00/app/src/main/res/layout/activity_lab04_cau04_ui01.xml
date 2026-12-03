@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/Layout_Cau04_UI01"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fitsSystemWindows="true"
+    android:orientation="vertical"
+    android:padding="20dp">
+
+    <!-- Khoảng trống tránh thanh thời gian trên Pixel 7 -->
+    <Space
+        android:layout_width="match_parent"
+        android:layout_height="32dp" />
+
+    <TextView
+        android:id="@+id/Tv_TieuDe01"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:text="Đăng nhập / Đăng ký (SQLite + MD5)"
+        android:textColor="#D32F2F"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="20dp" />
+
+    <EditText
+        android:id="@+id/Edt_TaiKhoan"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Tên đăng nhập (username)"
+        android:layout_marginBottom="12dp" />
+
+    <EditText
+        android:id="@+id/Edt_MatKhau"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Mật khẩu (password)"
+        android:inputType="textPassword"
+        android:layout_marginBottom="16dp" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginBottom="16dp">
+
+        <Button
+            android:id="@+id/Bt_DangNhap"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="ĐĂNG NHẬP"
+            android:layout_marginEnd="8dp" />
+
+        <Button
+            android:id="@+id/Bt_DangKy"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="ĐĂNG KÝ" />
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/Tv_ChuoiMD5"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="#F5F5F5"
+        android:padding="10dp"
+        android:text="Mã băm MD5 của password sẽ hiển thị tại đây khi thao tác"
+        android:textSize="14sp"
+        android:layout_marginBottom="24dp" />
+
+    <Button
+        android:id="@+id/Bt_MoQuanLyLop"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Mở Quản Lý Lớp Học (Lab04_Cau04_UI02)" />
+
+</LinearLayout>

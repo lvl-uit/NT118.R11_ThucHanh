@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item name="Bt_Cau01" type="id" />
+    <item name="Layout_Main" type="id" />
+    <item name="Tv_TieuDeChinh" type="id" />
+    <item name="Tv_TieuDe01" type="id" />
+    <item name="Bt_Clip" type="id" />
+    <item name="Tv_TieuDe02" type="id" />
+    <item name="Bt_Cau02" type="id" />
+    <item name="Bt_Cau03" type="id" />
+    <item name="Bt_Cau04" type="id" />
+</resources>

@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fitsSystemWindows="true"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:id="@+id/Layout_Main"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <Space
+            android:layout_width="match_parent"
+            android:layout_height="16dp" />
+
+        <!-- TIÊU ĐỀ CHÍNH Ở TRÊN CÙNG -->
+        <TextView
+            android:id="@+id/Tv_TieuDeChinh"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:text="LAB 04: LƯU TRỮ DỮ LIỆU"
+            android:textColor="#1A237E"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="12dp" />
+
+        <!-- VÙNG NỘI DUNG NẰM GIỮA MÀN HÌNH THEO CHIỀU DỌC -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:gravity="center_vertical"
+            android:orientation="vertical">
+
+            <!-- VÍ DỤ MINH HỌA -->
+            <TextView
+                android:id="@+id/Tv_TieuDe01"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="VÍ DỤ MINH HỌA"
+                android:textColor="#3F51B5"
+                android:textSize="13sp"
+                android:textStyle="bold"
+                android:layout_marginBottom="6dp" />
+
+            <Button
+                android:id="@+id/Bt_Clip"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="10dp"
+                android:text="Lịch sử tính toán"
+                android:layout_marginBottom="14dp" />
+
+            <!-- PHẦN I: SHAREDPREFERENCES -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Phần I: Ứng dụng Phương thức SharedPreferences"
+                android:textColor="#3F51B5"
+                android:textSize="13sp"
+                android:textStyle="bold"
+                android:layout_marginBottom="6dp" />
+
+            <Button
+                android:id="@+id/Bt_Cau01"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="10dp"
+                android:text="Câu 01: SharedPreferences"
+                android:layout_marginBottom="6dp" />
+
+            <Button
+                android:id="@+id/Bt_Cau01_UI02"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="10dp"
+                android:text="Câu 01: Preference Setting"
+                android:layout_marginBottom="14dp" />
+
+            <!-- PHẦN II: INTERNAL STORAGE -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Phần II: Ứng dụng Phương thức Internal Storage"
+                android:textColor="#3F51B5"
+                android:textSize="13sp"
+                android:textStyle="bold"
+                android:layout_marginBottom="6dp" />
+
+            <Button
+                android:id="@+id/Bt_Cau02"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="10dp"
+                android:text="Câu 02: Internal Storage"
+                android:layout_marginBottom="14dp" />
+
+            <!-- PHẦN III: EXTERNAL STORAGE -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Phần III: Ứng dụng Phương thức External Storage"
+                android:textColor="#3F51B5"
+                android:textSize="13sp"
+                android:textStyle="bold"
+                android:layout_marginBottom="6dp" />
+
+            <Button
+                android:id="@+id/Bt_Cau03"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="10dp"
+                android:text="Câu 03: External Storage"
+                android:layout_marginBottom="14dp" />
+
+            <!-- PHẦN IV: SQLITE -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Phần IV: Ứng dụng Phương thức SQLite"
+                android:textColor="#3F51B5"
+                android:textSize="13sp"
+                android:textStyle="bold"
+                android:layout_marginBottom="6dp" />
+
+            <Button
+                android:id="@+id/Bt_Cau04"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="10dp"
+                android:text="Câu 04: SQLite Database" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+</ScrollView>
